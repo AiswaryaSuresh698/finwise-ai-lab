@@ -1,0 +1,10 @@
+.env
+venv/
+__pycache__/
+
+data/
+finwise_storage/
+
+*.pyc
+google_sheet_json
+*.json
